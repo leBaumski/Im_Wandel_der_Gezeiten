@@ -15,7 +15,7 @@ Inhaltsangabe - derzeit:
 
 1.3 Der Meister
 
-1.4 Die Freischar
+1.4 Die Freischar/Das Kolloquium
 
 1.5 Hexerei
 
