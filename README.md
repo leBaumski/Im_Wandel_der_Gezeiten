@@ -21,7 +21,7 @@ Inhaltsangabe - derzeit:
 
 1.A Das Amt
 
-1.B Die Essenz
+1.B Kräuter/Die Essenz
 
 1.C Der Äther
 
