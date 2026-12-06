@@ -17,7 +17,7 @@ Inhaltsangabe - derzeit:
 
 1.4 Die Freischar/Das Kolloquium
 
-1.5 Hexerei
+1.5 Die Jagd/Hexerei
 
 1.A Das Amt
 
